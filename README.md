@@ -2,7 +2,9 @@
 
 A curated list of various learning resources for computer graphics on mobile devices.
 
+- [Awesome Mobile Graphics](#awesome-mobile-graphics)
 - [Fundamentals](#fundamentals)
+  - [Vulkan](#vulkan)
 - [Best Practices](#best-practices)
   - [OpenGL ES](#opengl-es)
   - [Vulkan](#vulkan-1)
@@ -63,6 +65,7 @@ A curated list of various learning resources for computer graphics on mobile dev
 ## Arm Mali
 
 * [Mali GPU Training](https://youtube.com/playlist?list=PLKjl7IFAwc4QUTejaX2vpIwXstbgf8Ik7) - A comprehensive training series from mobile graphics fundamentals to performance analysis.
+* [Vulkan Best Practices for Mobile Development](https://www.youtube.com/watch?v=fWeR4ECVcW8) [(slides)](https://www.vulkan.org/user/pages/09.events/vulkanised-2025/T18-Pete-Harris-Arm-MobileBestPractices.pdf) by Pete Harris - A concise overview of efficient scheduling, Deferred Vertex Shading (DVS), and Fragment Prepass Hidden Surface Removal on Mali GPUs.
 * Mali Optimization Resources with [Unreal](https://www.arm.com/resources/unreal) and [Unity](https://www.arm.com/resources/unity) - Introductory guidelines for profiling games and optimizing artwork.
 * [Graphics and Gaming Development](https://developer.arm.com/solutions/graphics-and-gaming) - Official Mali developer resources.
 * [Arm Mali GPU Best Practices Developer Guide](https://developer.arm.com/documentation/101897/latest) - A complete guide for Mali graphics programming with OpenGL ES and Vulkan.
@@ -96,7 +99,7 @@ A curated list of various learning resources for computer graphics on mobile dev
   * Video recordings: [2020,](https://www.youtube.com/watch?v=wOBCWZJq6zs) [2018,](https://dl.acm.org/doi/10.1145/3214834.3214857) [2016,](https://dl.acm.org/doi/10.1145/2897826.2927312) [2015.](https://dl.acm.org/doi/10.1145/2776880.2787664)
 * [Event Archive from Galaxy GameDev](https://developer.samsung.com/galaxy-gamedev/event-archive.html) - Quite a few collected slides and videos from conference talks at GDC, Unreal Summit, Unity Unite, etc.
 * Vulkanised - Informative best and worst practices from game devs pioneering with Vulkan
-  * Video recordings: [2024,](https://vulkan.org/events/vulkanised-2024) [2023,](https://vulkan.org/events/vulkanised-2023#talks) [2022,](https://www.khronos.org/events/vulkanised-webinar-february-2022) [2021,](https://www.khronos.org/events/vulkanised-2021) [2019,](https://www.khronos.org/developers/library/2019-vulkanised-is-back) [2017.](https://www.khronos.org/events/vulkanised-experience-from-game-devs-pioneering-with-vulkan1)
+  * Video recordings: [2025,](https://www.vulkan.org/events/vulkanised-2025) [2024,](https://vulkan.org/events/vulkanised-2024) [2023,](https://vulkan.org/events/vulkanised-2023#talks) [2022,](https://www.khronos.org/events/vulkanised-webinar-february-2022) [2021,](https://www.khronos.org/events/vulkanised-2021) [2019,](https://www.khronos.org/developers/library/2019-vulkanised-is-back) [2017.](https://www.khronos.org/events/vulkanised-experience-from-game-devs-pioneering-with-vulkan1)
 
 # Sample Code
 
@@ -122,6 +125,9 @@ A curated list of various learning resources for computer graphics on mobile dev
 * [Vulkan Ecosystem Developer Tools](https://www.youtube.com/watch?v=jItHShexBf4&t=14403s) ([slides](https://www.lunarg.com/wp-content/uploads/2023/05/Vulkan-Ecosystem-Developer-Tools-Osaka-MAY2023.pdf)) by Spencer Fricke - A quick roll call of available dev-tools to prevent reinventing the wheel.
 * [Using Vulkan Validation Effectively](https://www.youtube.com/watch?v=jItHShexBf4&t=10224s) ([slides](https://www.lunarg.com/wp-content/uploads/2023/11/Using-Vulkan-Validation-Effectively-Osaka.pdf)) by Spencer Fricke - An instructive guide for using validation layer and debug utilities extension.
 * [Introduction to Using SPIR-V](https://www.youtube.com/watch?v=jItHShexBf4&t=13229s) ([slides](https://www.lunarg.com/wp-content/uploads/2023/05/SPIRV-Osaka-MAY2023.pdf)) by Spencer Fricke - A quick start guide for learning how to read and understand SPIR-V.
+* [libGPULayers: Diagnostic Vulkan Layers for Android](https://www.youtube.com/watch?v=5TOuTXBfgok) [(slides)](https://www.vulkan.org/user/pages/09.events/vulkanised-2025/T19-Pete-Harris-Arm-libGPULayers.pdf) by Pete Harris - A handy tooling to rapidly create Vulkan layers for ad hoc experiments.
+  * [layer_gpu_profile](https://github.com/ARM-software/libGPULayers/blob/main/layer_gpu_profile/README_LAYER.md) - An efficient frame profiler for Mali GPUs, providing per-workload performance counters (render/compute pass, AS build) for rapid diagnostics.
+  * [layer_gpu_support](https://github.com/ARM-software/libGPULayers/blob/main/layer_gpu_support/README_LAYER.md) - A user-friendly diagnostic layer that quickly triages functional and performance issues in applications by selectively overriding API behavior.
 
 ## Android
 
@@ -147,7 +153,7 @@ A curated list of various learning resources for computer graphics on mobile dev
 * [Accelerating Mali GPU analysis using Streamline](https://community.arm.com/developer/tools-software/graphics/b/blog/posts/accelerating-mali-gpu-analysis-using-arm-mobile-studio) by Peter Harris - A quick overview of using Streamline template charts.
 * [Workload Pipelining](https://developer.arm.com/solutions/graphics-and-gaming/developer-guides/learn-the-basics/workload-pipelining/single-page) - A clear illustration of various pipeline bottlenecks.
 * [Frame Pipelining](https://community.arm.com/developer/tools-software/graphics/b/blog/posts/the-mali-gpu-an-abstract-machine-part-1---frame-pipelining) by Peter Harris - A lucid explanation of asynchronous execution of rendering pipeline beneath GL APIs.
-* Mali GPU Performance Counters: [Immortalis-G925/Mali-G725](https://developer.arm.com/documentation/109793/0101/Arm--Immortalis-G925-and-Mali-G725-GPU-performance-counters?lang=en), [G720](https://developer.arm.com/documentation/108081/0101/Arm--Immortalis-G720-and-Mali-G720-GPU-performance-counters?lang=en), [G715](https://developer.arm.com/documentation/107776/0100/?lang=en), [G710](https://developer.arm.com/documentation/102813/0102/?lang=en), and <a href="https://developer.arm.com/documentation#f[navigationhierarchiescontenttype]=Performance%20Counters%20Guide">others.</a>
+* Mali GPU Performance Counters: [Mali G1-Ultra](https://developer.arm.com/documentation/111042/0100/Arm--Mali-G1-GPU-performance-counters?lang=en), [Immortalis-G925/Mali-G725](https://developer.arm.com/documentation/109793/0101/Arm--Immortalis-G925-and-Mali-G725-GPU-performance-counters?lang=en), [G720](https://developer.arm.com/documentation/108081/0101/Arm--Immortalis-G720-and-Mali-G720-GPU-performance-counters?lang=en), [G715](https://developer.arm.com/documentation/107776/0100/?lang=en), [G710](https://developer.arm.com/documentation/102813/0102/?lang=en), and <a href="https://developer.arm.com/documentation#f[navigationhierarchiescontenttype]=Performance%20Counters%20Guide">others.</a>
 * [Arm GPU Software Developer Errata Notice for Application Developers](https://developer.arm.com/documentation/SDEN-3735689/latest) - An informative document for known driver bugs, application workarounds and fixed driver version.
 * [Mali GPU Datasheet](https://developer.arm.com/documentation/102849/0100/?lang=en) - Reference datasheet for device properties such as 'Warp width', 'Max thread count', 'Tile bits/pixel', etc.
 
