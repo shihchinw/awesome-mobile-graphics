@@ -21,6 +21,7 @@ A curated list of various learning resources for computer graphics on mobile dev
   - [Android](#android)
   - [Mali](#mali)
   - [Adreno](#adreno)
+  - [Apple](#apple-1)
   - [Unreal](#unreal)
   - [Unity](#unity)
 
@@ -74,12 +75,15 @@ A curated list of various learning resources for computer graphics on mobile dev
 * [The Benefits of Buffer Packing](https://developer.arm.com/solutions/graphics-and-gaming/developer-guides/learn-the-basics/the-benefits-of-buffer-packing/single-page) - Several performance tips related to bandwidth usage saving.
 * [Using Asynchronous Compute on Arm Mali GPUs: A Practical Sample](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/using-asynchronous-compute-on-arm-mali-gpus) by Hans-Kristian Arntzen - An informative introduction to async-compute scheduling on Mali devices.
 * [Deferred Shading on Mobile: An API Overview](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/deferred-shading-on-mobile) by Hans-Kristian Arntzen - A crisp introduction to bandwidth saving techniques on deferred shading with various API options.
+* [Framebuffer Fetch in Vulkan](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/framebuffer-fetch-in-vulkan) by Jan-Harald Fredriksen - A practical introduction to Vulkan extensions for accessing framebuffer attachments on-tile, with synchronization guidance for programmable blending and deferred shading.
 * [Hidden Surface Removal in Immortalis-G925: The Fragment Prepass](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/immortalis-g925-the-fragment-prepass) by Tord Øygard - An in-depth explanation on how Fragment Prepass works, along with best practices to avoid performance pitfalls.
 
 ## Qualcomm Adreno
 
 * [Game Developer Guides](https://docs.qualcomm.com/doc/80-78185-2/topic/gpu.html) - A best practice for Adreno graphics programming with OpenGL ES and Vulkan.
   * [Practical Shader Optimization Tips on Adreno Architectures.](https://docs.qualcomm.com/doc/80-78185-2/topic/mobile_best_practices.html#mobile-shaders-best-practices)
+  * [Tile Shading Vulkan Extensions](https://docs.qualcomm.com/doc/80-78185-2/topic/overview.html#tile-shading-vulkan-extensions) - An overview of explicit GMEM management, enabling graphics and compute workloads to share on-chip resources and reduce memory bandwidth usage.
+  * A list of Vulkan features that disable [Universal BandWidth Compression (UBWC).](https://docs.qualcomm.com/nav/home/mobile_best_practices.html?product=1601111740035277#universal-bandwidth-compression-ubwc)
 * [OpenCL General Programming and Optimization Guide.](https://docs.qualcomm.com/bundle/publicresource/80-NB295-11_REV_C_Qualcomm_Snapdragon_Mobile_Platform_Opencl_General_Programming_and_Optimization.pdf)
 
 ## Imagination PowerVR
@@ -97,9 +101,12 @@ A curated list of various learning resources for computer graphics on mobile dev
 
 * [Moving Mobile Graphics,](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/moving-mobile-graphics) SIGGRAPH Course Notes - Technical and inspirational talks from practitioners at the forefront.
   * Video recordings: [2024,](https://dl.acm.org/doi/10.1145/3664475.3664528) [2020,](https://www.youtube.com/watch?v=wOBCWZJq6zs) [2018,](https://dl.acm.org/doi/10.1145/3214834.3214857) [2016,](https://dl.acm.org/doi/10.1145/2897826.2927312) [2015.](https://dl.acm.org/doi/10.1145/2776880.2787664)
-* [Event Archive from Galaxy GameDev](https://developer.samsung.com/galaxy-gamedev/event-archive.html) - Quite a few collected slides and videos from conference talks at GDC, Unreal Summit, Unity Unite, etc.
+* [Event Archive from Galaxy GameDev (2016-2022)](https://developer.samsung.com/galaxy-gamedev/event-archive.html) - Quite a few collected slides and videos from conference talks at GDC, Unreal Summit, Unity Unite, etc.
 * Vulkanised - Informative best and worst practices from game devs pioneering with Vulkan
   * Video recordings: [2026,](https://vulkan.org/events/vulkanised-2026#program) [2025,](https://www.vulkan.org/events/vulkanised-2025#agenda) [2024,](https://vulkan.org/events/vulkanised-2024) [2023,](https://vulkan.org/events/vulkanised-2023#talks) [2022,](https://www.khronos.org/events/vulkanised-webinar-february-2022) [2021,](https://www.khronos.org/events/vulkanised-2021) [2019,](https://www.khronos.org/developers/library/2019-vulkanised-is-back) [2017.](https://www.khronos.org/events/vulkanised-experience-from-game-devs-pioneering-with-vulkan1)
+* GDC 2026
+  * [Arm](https://www.youtube.com/playlist?list=PLQ0d0_9lfP61ZxocayJ4fYcith2gX86_K) - Practical talks on mobile game optimization, neural graphics, upscaling, and real-time global illumination, with examples from Unity and Unreal Engine.
+  * [Snapdragon Gaming](https://youtube.com/playlist?list=PLxeazpXYyqtP2BRhk9Vev2uZhcJBczd_o&si=1Jlm7tK3jjcD5E0z) - Practical sessions on Adreno memory efficiency, UE5 mobile rendering optimization, and on-device AI for games.
 
 # Sample Code
 
@@ -113,6 +120,7 @@ A curated list of various learning resources for computer graphics on mobile dev
 
 * [Vulkan Samples](https://github.com/KhronosGroup/Vulkan-Samples) - Educational source code with informative explanation for developing optimized Vulkan application.
 * [Android Vulkan Tutorial](https://github.com/googlesamples/android-vulkan-tutorials) - Beginner guide to develop Vulkan sample with Android Studio.
+* [Adreno Vulkan Code Sample Framework](https://github.com/SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework) - A collection of C++ components and sample applications for exploring Vulkan rendering on Adreno GPUs, with Android and Windows build support.
 * [PowerVR Vulkan Examples.](https://github.com/powervr-graphics/Native_SDK/tree/master/examples/Vulkan)
 
 # Profiling & Debugging
@@ -133,6 +141,7 @@ A curated list of various learning resources for computer graphics on mobile dev
 
 * [Game Development Guides on Android,](https://developer.android.com/games/guides) including tools, libraries, best practices, etc.
 * [Modern Android Development Skills on Performance](https://www.youtube.com/playlist?list=PLWz5rJ2EKKc-xjSI-rWn9SViXivBhQUnp) - A video series of brief overviews on various profiling tools (ex. Systrace, Perfetto, etc.) on Android.
+* [Android Performance Analyzer (APA)](https://developer.android.com/android-performance-analyzer) - A unified profiler for Android apps and games, integrating CPU, GPU, memory, and power usage data through system tracing, with support for Vulkan debug markers.
 * [Android GPU Inspector](https://developer.android.com/agi) - A unified profiler for various GPU IPs on Android (only for few [supported devices](https://developer.android.com/agi/supported-devices) currently).
   * [Analyze a System Trace](https://developer.android.com/agi/sys-trace/long) - A comprehensive tutorial of system inspection.
 * [System Tracing](https://developer.android.com/topic/performance/tracing)
@@ -147,21 +156,26 @@ A curated list of various learning resources for computer graphics on mobile dev
 
 ## Mali
 * [Arm Performance Studio](https://developer.arm.com/Tools%20and%20Software/Arm%20Performance%20Studio%20for%20Mobile) - A developer suite contains GPU profiler, frame analyzer, and offline shader compiler.
+  * [RenderDoc for Arm GPUs](https://developer.arm.com/tools-and-software/renderdoc-for-arm-gpus) ([manuals](https://support.arm.com/documentation/109669/2026-5/Get-started-with-Arm-RenderDoc-for-Arm-GPUs/Analyze-and-debug-your-capture)) - An Arm-maintained fork supporting graphics debugging, Vulkan ray tracing, Arm ML Vulkan extensions, and improved Android compatibility.
   * [Optimizing mobile games using Arm Mobile Studio](https://www.youtube.com/watch?v=gcxIuwBZyic) - A quick overview on performance optimization workflow.
+  * [Finding (and fixing) hidden performance problems in mobile games with Arm Performance Studio](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/finding-and-fixing-hidden-performance-problems-in-mobile-games-with-arm-performance-studio) ([video](https://www.youtube.com/watch?v=PuQEp2LVBuc)) by John French - A practical walkthrough of using Streamline counters and Frame Advisor to identify hidden geometry and fragment processing bottlenecks in Unity games.
   * Educational [videos](https://on-demand.arm.com/flow/arm/devhub/sessionCatalog/page/pubSessCatalog?search.category=1680252620842003scxY) and step-by-step [tutorials](https://learn.arm.com/learning-paths/smartphones-and-mobile/) on Arm Developer Hub.
 * [Android performance triage with Streamline](https://developer.arm.com/documentation/102540/latest) - A step-by-step diagnosis guide to identify performance problem.
 * [Accelerating Mali GPU analysis using Streamline](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/accelerating-mali-gpu-analysis-using-arm-mobile-studio) by Peter Harris - A quick overview of using Streamline template charts.
 * [Workload Pipelining](https://developer.arm.com/solutions/graphics-and-gaming/developer-guides/learn-the-basics/workload-pipelining/single-page) - A clear illustration of various pipeline bottlenecks.
 * [Frame Pipelining](https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/the-mali-gpu-an-abstract-machine-part-1---frame-pipelining) by Peter Harris - A lucid explanation of asynchronous execution of rendering pipeline beneath GL APIs.
-* Mali GPU Performance Counters: [Mali G1-Ultra](https://developer.arm.com/documentation/111042/0100/Arm--Mali-G1-GPU-performance-counters?lang=en), [Immortalis-G925/Mali-G725](https://developer.arm.com/documentation/109793/0101/Arm--Immortalis-G925-and-Mali-G725-GPU-performance-counters?lang=en), [G720](https://developer.arm.com/documentation/108081/0101/Arm--Immortalis-G720-and-Mali-G720-GPU-performance-counters?lang=en), [G715](https://developer.arm.com/documentation/107776/0100/?lang=en), [G710](https://developer.arm.com/documentation/102813/0102/?lang=en), and <a href="https://developer.arm.com/documentation#f[navigationhierarchiescontenttype]=Performance%20Counters%20Guide">others.</a>
+* Mali GPU Performance Counters: [Mali G2](https://arm-software.github.io/libGPUCounters/mali_g2_counter_reference.html), [Mali G1](https://arm-software.github.io/libGPUCounters/mali_g1_counter_reference.html), [Immortalis-G925/Mali-G725](https://developer.arm.com/documentation/109793/0101/Arm--Immortalis-G925-and-Mali-G725-GPU-performance-counters?lang=en), [G720](https://developer.arm.com/documentation/108081/0101/Arm--Immortalis-G720-and-Mali-G720-GPU-performance-counters?lang=en), [G715](https://developer.arm.com/documentation/107776/0100/?lang=en), [G710](https://developer.arm.com/documentation/102813/0102/?lang=en), and <a href="https://developer.arm.com/documentation#f[navigationhierarchiescontenttype]=Performance%20Counters%20Guide">others.</a> - Reference guides to Mali GPU counters, with G1 and G2 coverage of workload execution and performance bottleneck analysis.
 * [Arm GPU Software Developer Errata Notice for Application Developers](https://developer.arm.com/documentation/SDEN-3735689/latest) - An informative document for known driver bugs, application workarounds and fixed driver version.
 * [Mali GPU Datasheet](https://developer.arm.com/documentation/102849/0100/?lang=en) - Reference datasheet for device properties such as 'Warp width', 'Max thread count', 'Tile bits/pixel', etc.
 
 ## Adreno
 
-* [Snapdragon Profiler.](https://developer.qualcomm.com/software/snapdragon-profiler)
+* [Snapdragon Profiler](https://developer.qualcomm.com/software/snapdragon-profiler) - A profiling tool combining hardware counters, system tracing, and frame captures to diagnose CPU and GPU performance bottlenecks.
 * [Identify application bottlenecks](https://docs.qualcomm.com/doc/80-78185-2/topic/identify_application_bottlenecks.html) by using Snapdragon Trace Capture.
 * [Available Functionality for Supported Texture Format.](https://docs.qualcomm.com/doc/80-78185-2/topic/spec_sheets.html#texture-formats)
+
+## Apple
+* [Apple Metal Feature Set Tables](https://developer.apple.com/metal/Metal-Feature-Set-Tables.pdf) - A reference table of Metal feature support and implementation limits across GPU families, useful for checking platform capabilities.
 
 ## Unreal
 
